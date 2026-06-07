@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>APEX Drone Imagery · Aerial Photography & Cinematography</title>
+<meta name="description" content="APEX Drone Imagery. FAA Part 107 certified, fully licensed commercial aerial photography, cinematography, mapping and inspection services. Cinematic footage from above." />
+<link rel="icon" href="site/assets/apex-badge.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Sora:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="site/styles.css" />
+</head>
+<body>
+
+<!-- reusable logo mark -->
+<template id="markTpl">
+<svg viewBox="0 0 100 100" aria-hidden="true">
+  <circle cx="50" cy="50" r="45" fill="none" stroke="#25e06a" stroke-width="3"/>
+  <g stroke="#25e06a" stroke-width="1.4" opacity=".5">
+    <line x1="50" y1="50" x2="34" y2="34"/><line x1="50" y1="50" x2="66" y2="34"/>
+    <line x1="50" y1="50" x2="34" y2="66"/><line x1="50" y1="50" x2="66" y2="66"/>
+  </g>
+  <g fill="none" stroke="#25e06a" stroke-width="2">
+    <rect x="27" y="27" width="14" height="14" rx="3"/><rect x="59" y="27" width="14" height="14" rx="3"/>
+    <rect x="27" y="59" width="14" height="14" rx="3"/><rect x="59" y="59" width="14" height="14" rx="3"/>
+  </g>
+  <g fill="#5cff98">
+    <circle cx="34" cy="34" r="2.4"/><circle cx="66" cy="34" r="2.4"/>
+    <circle cx="34" cy="66" r="2.4"/><circle cx="66" cy="66" r="2.4"/>
+  </g>
+  <polygon points="50,42 57,46 57,54 50,58 43,54 43,46" fill="#06160e" stroke="#25e06a" stroke-width="2"/>
+  <circle cx="50" cy="50" r="2.6" fill="#5cff98"/>
+</svg>
+</template>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top">
+      <span class="markholder"></span>
+      <span>
+        <span class="bt">APEX</span><br>
+        <span class="bs">Drone Imagery</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#reel">Showreel</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="#contact">Book a shoot <span class="arw">→</span></a>
+      <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mmenu">
+  <a href="#services"><span class="n">01</span>Services</a>
+  <a href="#reel"><span class="n">02</span>Showreel</a>
+  <a href="#work"><span class="n">03</span>Work</a>
+  <a href="#process"><span class="n">04</span>Process</a>
+  <a href="#about"><span class="n">05</span>About</a>
+  <a href="#contact"><span class="n">06</span>Contact</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-media">
+    <div class="vid">
+      <div class="rec"><span class="chip live"><span class="dot"></span>Reel</span></div>
+      <div class="vlabel">APEX_SHOWREEL_2025.MP4 · drop your background video</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow reveal">FAA Part 107 · Licensed for Commercial Use · Insured</span>
+        <h1 class="display reveal d1">The world looks<br>better <span class="grad">from above.</span></h1>
+        <p class="lead reveal d2">Commercial aerial photography and video for brands, real estate, events and the built environment. Fully licensed for commercial use. We plan the flight, capture the shot, and deliver footage that moves.</p>
+        <div class="hero-cta reveal d3">
+          <a class="btn btn-primary" href="#contact">Book a shoot <span class="arw">→</span></a>
+          <a class="btn btn-ghost" href="#reel">Watch the reel</a>
+        </div>
+        <div class="hero-stats reveal d4">
+          <span class="chip"><span class="dot"></span>Alt 0–400 ft</span>
+          <span class="chip"><span class="dot"></span>4K / 6K · 120 fps</span>
+          <span class="chip"><span class="dot"></span>48-hr delivery</span>
+        </div>
+      </div>
+      <div class="hero-side reveal d3">
+        <div class="vid hud">
+          <div class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+          <div class="vlabel">CLIP_01.MP4</div>
+        </div>
+        <div class="hero-mini">
+          <image-slot id="hero-mini-1" class="media hud" shape="rect" placeholder="Drop a photo"></image-slot>
+          <image-slot id="hero-mini-2" class="media hud" shape="rect" placeholder="Drop a photo"></image-slot>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scrollcue"><span>Scroll</span><span class="ln"></span></div>
+</header>
+
+<!-- ============ TRUST ============ -->
+<section class="trust">
+  <div class="trust-in">
+    <div class="item"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6z"/></svg>FAA Part 107 Certified</div>
+    <div class="item"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M9 13l-2 8 5-3 5 3-2-8"/></svg>$2M Liability Insured</div>
+    <div class="item"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/></svg>6K HDR Capable</div>
+    <div class="item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>48-Hour Turnaround</div>
+    <div class="item"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Licensed for Commercial Use</div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="left">
+        <span class="eyebrow reveal"><span class="section-num">// 01</span> Services</span>
+        <h2 class="h2 reveal d1">Every angle, <span class="grad">covered.</span></h2>
+        <p class="reveal d2">From a single hero shot to a full multi-day commercial production, we bring the right aircraft, sensors and crew for the job, every flight fully licensed for commercial use.</p>
+      </div>
+      <a class="btn btn-ghost reveal d2" href="#contact">Discuss your project <span class="arw">→</span></a>
+    </div>
+
+    <div class="svc-grid reveal">
+      <div class="svc">
+        <span class="sn">01</span>
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></div>
+        <h3 class="h3">Aerial Cinematography</h3>
+        <p>Smooth, cinematic motion for films, commercials and brand stories: reveal shots, fly-throughs and dynamic tracking.</p>
+        <div class="tags"><span class="tag">FPV</span><span class="tag">6K HDR</span><span class="tag">Log color</span></div>
+      </div>
+      <div class="svc">
+        <span class="sn">02</span>
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3 class="h3">Real Estate & Property</h3>
+        <p>Listings that sell faster: aerial stills, twilight shots, property video tours and boundary context for agents and developers.</p>
+        <div class="tags"><span class="tag">Listings</span><span class="tag">Twilight</span><span class="tag">Tours</span></div>
+      </div>
+      <div class="svc">
+        <span class="sn">03</span>
+        <div class="ic"><svg viewBox="0 0 24 24"><polygon points="3 7 9 4 15 7 21 4 21 17 15 20 9 17 3 20"/><line x1="9" y1="4" x2="9" y2="17"/><line x1="15" y1="7" x2="15" y2="20"/></svg></div>
+        <h3 class="h3">Mapping & Surveying</h3>
+        <p>Orthomosaics, 3D models, volumetrics and progress mapping for construction, agriculture and land planning.</p>
+        <div class="tags"><span class="tag">Ortho</span><span class="tag">3D mesh</span><span class="tag">GCP</span></div>
+      </div>
+      <div class="svc">
+        <span class="sn">04</span>
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg></div>
+        <h3 class="h3">Inspections</h3>
+        <p>Safe, close-range visual inspection of roofs, towers, solar arrays and infrastructure. No scaffolding, no shutdowns.</p>
+        <div class="tags"><span class="tag">Thermal</span><span class="tag">Zoom</span><span class="tag">Reports</span></div>
+      </div>
+      <div class="svc">
+        <span class="sn">05</span>
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M15 20c0-2 2-3.5 4-3.5"/></svg></div>
+        <h3 class="h3">Events & Live</h3>
+        <p>Weddings, festivals, sport and corporate events captured from above, plus optional live aerial feeds to screen.</p>
+        <div class="tags"><span class="tag">Weddings</span><span class="tag">Sport</span><span class="tag">Live feed</span></div>
+      </div>
+      <div class="svc">
+        <span class="sn">06</span>
+        <div class="ic"><svg viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><circle cx="9" cy="7" r="2.5" fill="#06160e"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="15" cy="17" r="2.5" fill="#06160e"/></svg></div>
+        <h3 class="h3">Editing & Post</h3>
+        <p>Full post-production: edit, grade, sound design and delivery in every format your channels need.</p>
+        <div class="tags"><span class="tag">Edit</span><span class="tag">Grade</span><span class="tag">Socials</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOWREEL ============ -->
+<section class="sec reel" id="reel">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="left">
+        <span class="eyebrow reveal"><span class="section-num">// 02</span> Showreel</span>
+        <h2 class="h2 reveal d1">2025 aerial reel</h2>
+      </div>
+      <p class="reveal d2" style="max-width:36ch;font-family:var(--ff-mono);font-size:13px;letter-spacing:.04em;color:var(--muted)">A two-minute cut of recent work across cinema, property and live events.</p>
+    </div>
+    <div class="vid reel-frame hud reveal">
+      <div class="rec"><span class="chip live"><span class="dot"></span>Rec 02:14</span></div>
+      <div class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+      <div class="vlabel">APEX_REEL_2025_4K.MP4 · drop your showreel here</div>
+    </div>
+    <div class="reel-meta reveal d1">
+      <span class="chip"><span class="dot"></span>Shot on Mavic 3 Cine · Inspire 3</span>
+      <span class="chip"><span class="dot"></span>ProRes 422 HQ</span>
+      <span class="chip"><span class="dot"></span>Graded in DaVinci</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="left">
+        <span class="eyebrow reveal"><span class="section-num">// 03</span> Selected work</span>
+        <h2 class="h2 reveal d1">From the flight log</h2>
+      </div>
+      <div class="filters reveal d2">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="cinematic">Cinematic</button>
+        <button data-filter="real-estate">Real Estate</button>
+        <button data-filter="mapping">Mapping</button>
+        <button data-filter="events">Events</button>
+      </div>
+    </div>
+
+    <div class="gallery reveal">
+      <div class="tile col-6 r2 hud" data-cat="cinematic">
+        <image-slot id="g1" class="media" shape="rect" placeholder="Drop hero photo / still"></image-slot>
+        <div class="scrim"></div>
+        <div class="cap"><div class="c">Cinematic</div><div class="t">Coastal Reveal · Brand Film</div></div>
+      </div>
+      <div class="tile col-3 hud" data-cat="real-estate">
+        <image-slot id="g2" class="media" shape="rect" placeholder="Drop photo"></image-slot>
+        <div class="scrim"></div>
+        <div class="cap"><div class="c">Real Estate</div><div class="t">Hillside Estate</div></div>
+      </div>
+      <div class="tile col-3 vid hud" data-cat="events">
+        <div class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        <div class="scrim"></div>
+        <div class="cap"><div class="c">Events</div><div class="t">Festival Flyover</div></div>
+      </div>
+      <div class="tile col-3 hud" data-cat="mapping">
+        <image-slot id="g3" class="media" shape="rect" placeholder="Drop ortho / map"></image-slot>
+        <div class="scrim"></div>
+        <div class="cap"><div class="c">Mapping</div><div class="t">Site Orthomosaic</div></div>
+      </div>
+      <div class="tile col-3 hud" data-cat="real-estate">
+        <image-slot id="g4" class="media" shape="rect" placeholder="Drop photo"></image-slot>
+        <div class="scrim"></div>
+        <div class="cap"><div class="c">Real Estate</div><div class="t">Twilight Listing</div></div>
+      </div>
+      <div class="tile col-4 vid hud" data-cat="cinematic">
+        <div class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+        <div class="scrim"></div>
+        <div class="cap"><div class="c">Cinematic</div><div class="t">Mountain Pass · FPV</div></div>
+      </div>
+      <div class="tile col-4 hud" data-cat="events">
+        <image-slot id="g5" class="media" shape="rect" placeholder="Drop photo"></image-slot>
+        <div class="scrim"></div>
+        <div class="cap"><div class="c">Events</div><div class="t">Stadium Opening</div></div>
+      </div>
+      <div class="tile col-4 hud" data-cat="mapping">
+        <image-slot id="g6" class="media" shape="rect" placeholder="Drop photo"></image-slot>
+        <div class="scrim"></div>
+        <div class="cap"><div class="c">Mapping</div><div class="t">Construction Progress</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="left">
+        <span class="eyebrow reveal"><span class="section-num">// 04</span> How it works</span>
+        <h2 class="h2 reveal d1">Wheels up in four steps</h2>
+      </div>
+    </div>
+    <div class="steps reveal">
+      <div class="step">
+        <div class="num">01</div>
+        <div class="bar"><i></i></div>
+        <h3 class="h3">Brief & quote</h3>
+        <p>Tell us the goal, location and deliverables. You get a clear scope and fixed quote within a day.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <div class="bar"><i style="width:60%"></i></div>
+        <h3 class="h3">Flight plan</h3>
+        <p>We handle airspace authorizations, permits and a shot list, so the shoot day runs on rails.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <div class="bar"><i style="width:85%"></i></div>
+        <h3 class="h3">Capture</h3>
+        <p>Certified pilots fly; a camera op frames. We shoot coverage and the hero shots you actually need.</p>
+      </div>
+      <div class="step">
+        <div class="num">04</div>
+        <div class="bar"><i style="width:100%"></i></div>
+        <h3 class="h3">Edit & deliver</h3>
+        <p>Edited, graded and delivered in every format, typically within 48 hours of the flight.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-media reveal">
+        <image-slot id="about-1" class="media hud" shape="rect" placeholder="Drop pilot / BTS photo"></image-slot>
+        <div class="vid hud tall">
+          <div class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+          <div class="vlabel">BTS.MP4</div>
+        </div>
+      </div>
+      <div class="reveal d1">
+        <span class="eyebrow"><span class="section-num">// 05</span> About</span>
+        <h2 class="h2" style="margin-top:18px">Pilots first.<br><span class="grad">Storytellers always.</span></h2>
+        <p class="lead" style="margin-top:22px">APEX Drone Imagery is a small, certified aerial crew obsessed with the shot. We pair precision flying with a filmmaker's eye, so every frame has intent, not just altitude.</p>
+        <p style="margin-top:18px;color:var(--text-2)">Fully insured and FAA Part 107 certified, every shoot is licensed for commercial use. We operate legally in controlled airspace and treat safety as part of the craft, not a checkbox.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="reveal">
+        <span class="eyebrow"><span class="section-num">// 06</span> Contact</span>
+        <h2 class="h2" style="margin-top:18px">Let's get<br>you <span class="grad">airborne.</span></h2>
+        <p class="lead" style="margin-top:20px">Tell us about your project and we'll come back with a plan and a quote within 24 hours.</p>
+        <div class="contact-info" style="margin-top:40px">
+          <div class="info-item">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <div><div class="k">Based in</div><div class="val">Pacific Northwest · travel worldwide</div></div>
+          </div>
+          <div class="info-item">
+            <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+            <div><div class="k">Email</div><div class="val">fly@apexdroneimagery.com</div></div>
+          </div>
+          <div class="info-item">
+            <div class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg></div>
+            <div><div class="k">Phone</div><div class="val">+1 (555) 027-1070</div></div>
+          </div>
+        </div>
+      </div>
+
+      <form class="form reveal d1" novalidate>
+        <div class="two">
+          <div class="field"><label>Name</label><input type="text" placeholder="Your name" required /></div>
+          <div class="field"><label>Email</label><input type="email" placeholder="you@email.com" required /></div>
+        </div>
+        <div class="two">
+          <div class="field"><label>Project type</label>
+            <select>
+              <option>Aerial cinematography</option>
+              <option>Real estate / property</option>
+              <option>Mapping & surveying</option>
+              <option>Inspection</option>
+              <option>Event / live</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label>Location</label><input type="text" placeholder="City / site" /></div>
+        </div>
+        <div class="field"><label>Tell us about the shoot</label><textarea placeholder="Goal, dates, deliverables…"></textarea></div>
+        <button class="btn btn-primary" type="submit" style="justify-content:center">Request a quote <span class="arw">→</span></button>
+        <p class="form-note">Typical reply within 24 hours · No spam, ever.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <span class="markholder"></span>
+          <span><span class="bt">APEX</span><br><span class="bs">Drone Imagery</span></span>
+        </a>
+        <p>Cinematic aerial photography & video. Certified, insured, and obsessed with the shot.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <a href="#services">Cinematography</a>
+        <a href="#services">Real Estate</a>
+        <a href="#services">Mapping</a>
+        <a href="#services">Inspections</a>
+        <a href="#services">Events</a>
+      </div>
+      <div class="foot-col">
+        <h4>Studio</h4>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#reel">Showreel</a>
+        <a href="#process">Process</a>
+      </div>
+      <div class="foot-col">
+        <h4>Get in touch</h4>
+        <a href="#contact">Book a shoot</a>
+        <a href="mailto:fly@apexdroneimagery.com">fly@apexdroneimagery.com</a>
+        <a href="tel:+15550271070">+1 (555) 027-1070</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2025</span> APEX Drone Imagery · FAA Part 107 · Fully Insured</span>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.2 1 .47 1.4.9.43.4.7.8.9 1.4.17.4.36 1 .42 2.2.07 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2-.2.6-.47 1-.9 1.4-.4.43-.8.7-1.4.9-.4.17-1 .36-2.2.42-1.3.07-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42-.6-.2-1-.47-1.4-.9-.43-.4-.7-.8-.9-1.4-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.2-.6.47-1 .9-1.4.4-.43.8-.7 1.4-.9.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1012 18.6 6.6 6.6 0 0012 5.4zm0 10.9a4.3 4.3 0 110-8.6 4.3 4.3 0 010 8.6zM18.9 5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 00-1.7-1.7C19.3 5.2 12 5.2 12 5.2s-7.3 0-8.9.4A2.5 2.5 0 001.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 001.7 1.7c1.6.4 8.9.4 8.9.4s7.3 0 8.9-.4a2.5 2.5 0 001.7-1.7C23 15.2 23 12 23 12zM9.8 15.3V8.7l5.7 3.3z"/></svg></a>
+        <a href="#" aria-label="Vimeo"><svg viewBox="0 0 24 24"><path d="M22 7.4c-.1 2.1-1.6 5-4.4 8.6-2.9 3.8-5.4 5.7-7.4 5.7-1.3 0-2.3-1.1-3.2-3.4l-1.7-6.3c-.6-2.3-1.3-3.4-2-3.4-.2 0-.7.3-1.6 1L0 8.3c1-.9 2-1.8 3-2.7 1.3-1.2 2.3-1.8 3-1.9 1.6-.2 2.6.9 3 3.3.4 2.6.7 4.2.9 4.8.5 2.3 1 3.4 1.6 3.4.5 0 1.2-.7 2.1-2.2.9-1.5 1.4-2.6 1.5-3.4.1-1.2-.4-1.8-1.5-1.8-.5 0-1 .1-1.6.4 1-3.3 3-4.9 5.8-4.8 2.1.1 3.1 1.4 3 4z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4 0 4.8 2.6 4.8 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="site/image-slot.js"></script>
+<script>
+  // stamp the logo mark into every holder
+  const mk=document.getElementById('markTpl').content;
+  document.querySelectorAll('.markholder').forEach(h=>h.appendChild(mk.cloneNode(true)));
+</script>
+<script src="site/app.js"></script>
+</body>
+</html>
